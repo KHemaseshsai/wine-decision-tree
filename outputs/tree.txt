@@ -1,0 +1,22 @@
+|--- color_intensity <= 3.82000
+|   |--- ash <= 3.00000
+|   |   |--- od280/od315_of_diluted_wines <= 3.73000
+|   |   |   |--- weights: [0.00000, 49.00000, 0.00000] class: 1
+|   |   |--- od280/od315_of_diluted_wines >  3.73000
+|   |   |   |--- weights: [1.00000, 0.00000, 0.00000] class: 0
+|   |--- ash >  3.00000
+|   |   |--- weights: [1.00000, 0.00000, 0.00000] class: 0
+|--- color_intensity >  3.82000
+|   |--- flavanoids <= 1.58000
+|   |   |--- alcalinity_of_ash <= 17.65000
+|   |   |   |--- weights: [0.00000, 1.00000, 0.00000] class: 1
+|   |   |--- alcalinity_of_ash >  17.65000
+|   |   |   |--- weights: [0.00000, 0.00000, 38.00000] class: 2
+|   |--- flavanoids >  1.58000
+|   |   |--- proline <= 724.50000
+|   |   |   |--- malic_acid <= 3.92000
+|   |   |   |   |--- weights: [0.00000, 7.00000, 0.00000] class: 1
+|   |   |   |--- malic_acid >  3.92000
+|   |   |   |   |--- weights: [1.00000, 0.00000, 0.00000] class: 0
+|   |   |--- proline >  724.50000
+|   |   |   |--- weights: [44.00000, 0.00000, 0.00000] class: 0

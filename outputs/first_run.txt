@@ -1,0 +1,4 @@
+Development (142, 13), test (36, 13), classes 0/1/2
+Development counts [47, 57, 38]
+Test counts [12, 14, 10]
+Depth 1 fold 1 validation accuracy 0.620690
